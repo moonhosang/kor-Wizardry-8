@@ -73,3 +73,4 @@ Wizardry 8(위저드리 8, Steam) 비공식 한국어 패치입니다. 메뉴, �
 - [Super Mega Baseball 4 (슈퍼 메가 베이스볼 4)](https://github.com/moonhosang/kor-Super-Mega-Baseball-4)
 - [Wizardry 8 (위저드리 8)](https://github.com/moonhosang/kor-Wizardry-8)
 - [Stranger of Sword City (스트레인저 오브 소드 시티)](https://github.com/moonhosang/kor-Stranger-of-Sword-City)
+- [Mordheim: City of the Damned (모드하임: 저주받은 자들의 도시)](https://github.com/moonhosang/kor-Mordheim)
