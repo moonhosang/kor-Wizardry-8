@@ -75,3 +75,4 @@ Wizardry 8(위저드리 8, Steam) 비공식 한국어 패치입니다. 메뉴, �
 - [Stranger of Sword City (스트레인저 오브 소드 시티)](https://github.com/moonhosang/kor-Stranger-of-Sword-City)
 - [Mordheim: City of the Damned (모드하임: 저주받은 자들의 도시)](https://github.com/moonhosang/kor-Mordheim)
 - [METAL GEAR SOLID V: THE PHANTOM PAIN (메탈기어 솔리드 V: 더 팬텀 페인)](https://github.com/moonhosang/kor-Metal-Gear-Solid-V)
+- [Warhammer: Vermintide 2 (워해머: 버민타이드 2)](https://github.com/moonhosang/kor-Warhammer-Vermintide-2)
