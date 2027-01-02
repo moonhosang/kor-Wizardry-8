@@ -66,17 +66,19 @@ Wizardry 8(위저드리 8, Steam) 비공식 한국어 패치입니다. 메뉴, �
 글꼴은 Noto Sans KR과 Noto Serif KR의 일부 글자를 그림으로 바꾼 것입니다([SIL Open Font License 1.1](NOTO_LICENSE.txt)). 게임 원본 파일은 들어 있지 않으며 정품 게임이 필요합니다. Wizardry는 소유자의 상표이며 이 패치와 관련이 없습니다.
 
 ## 한국어 패치 목록
-- [Field of Glory II (필드 오브 글로리 2)](https://github.com/moonhosang/kor-Field-of-Glory-2)
-- [Field of Glory II: Medieval (필드 오브 글로리 2: 미디블)](https://github.com/moonhosang/kor-Field-of-Glory-2-Medieval)
-- [Sengoku Jidai (전국시대 - 필드 오브 글로리)](https://github.com/moonhosang/kor-Sengoku-Jidai)
-- [Sonic Adventure DX (소닉 어드벤처 DX)](https://github.com/moonhosang/kor-Sonic-Adventure-DX)
-- [Super Mega Baseball 4 (슈퍼 메가 베이스볼 4)](https://github.com/moonhosang/kor-Super-Mega-Baseball-4)
-- [Wizardry 8 (위저드리 8)](https://github.com/moonhosang/kor-Wizardry-8)
-- [Stranger of Sword City (스트레인저 오브 소드 시티)](https://github.com/moonhosang/kor-Stranger-of-Sword-City)
-- [Mordheim: City of the Damned (모드하임: 저주받은 자들의 도시)](https://github.com/moonhosang/kor-Mordheim)
-- [METAL GEAR SOLID V: THE PHANTOM PAIN (메탈기어 솔리드 V: 더 팬텀 페인)](https://github.com/moonhosang/kor-Metal-Gear-Solid-V)
-- [Warhammer: Vermintide 2 (워해머: 버민타이드 2)](https://github.com/moonhosang/kor-Warhammer-Vermintide-2)
-- [Heroes of Might & Magic III - HD Edition (히어로즈 오브 마이트 앤 매직 3 HD)](https://github.com/moonhosang/kor-Heroes-3-HD)
-- [Mary Skelter Finale (신옥탑 메리스켈터 Finale)](https://github.com/moonhosang/kor-Mary-Skelter-Finale)
-- [XenoShyft (제노쉬프트)](https://github.com/moonhosang/kor-XenoShyft)
-- [Heroes of Might and Magic III (히어로즈 오브 마이트 앤 매직 III)](https://github.com/moonhosang/kor-Heroes-of-Might-and-Magic-III)
+날짜는 처음 공개한 날입니다.
+
+- [Super Mega Baseball 4 (슈퍼 메가 베이스볼 4)](https://github.com/moonhosang/kor-Super-Mega-Baseball-4) - 2026-12-29
+- [Field of Glory II (필드 오브 글로리 2)](https://github.com/moonhosang/kor-Field-of-Glory-2) - 2026-12-30
+- [Field of Glory II: Medieval (필드 오브 글로리 2: 미디블)](https://github.com/moonhosang/kor-Field-of-Glory-2-Medieval) - 2026-12-30
+- [Sengoku Jidai (전국시대 - 필드 오브 글로리)](https://github.com/moonhosang/kor-Sengoku-Jidai) - 2026-12-30
+- [Sonic Adventure DX (소닉 어드벤처 DX)](https://github.com/moonhosang/kor-Sonic-Adventure-DX) - 2026-12-30
+- [Wizardry 8 (위저드리 8)](https://github.com/moonhosang/kor-Wizardry-8) - 2026-12-31
+- [Stranger of Sword City (스트레인저 오브 소드 시티)](https://github.com/moonhosang/kor-Stranger-of-Sword-City) - 2026-12-31
+- [Mordheim: City of the Damned (모드하임: 저주받은 자들의 도시)](https://github.com/moonhosang/kor-Mordheim) - 2026-12-31
+- [METAL GEAR SOLID V: THE PHANTOM PAIN (메탈기어 솔리드 V: 더 팬텀 페인)](https://github.com/moonhosang/kor-Metal-Gear-Solid-V) - 2026-12-31 (최근 수정 2027-01-01, v1.1)
+- [Warhammer: Vermintide 2 (워해머: 버민타이드 2)](https://github.com/moonhosang/kor-Warhammer-Vermintide-2) - 2026-12-31 (최근 수정 2027-01-02, v1.2.10)
+- [Heroes of Might & Magic III - HD Edition (히어로즈 오브 마이트 앤 매직 3 HD)](https://github.com/moonhosang/kor-Heroes-3-HD) - 2027-01-01
+- [Mary Skelter Finale (신옥탑 메리스켈터 Finale)](https://github.com/moonhosang/kor-Mary-Skelter-Finale) - 2027-01-02
+- [XenoShyft (제노쉬프트)](https://github.com/moonhosang/kor-XenoShyft) - 2027-01-02
+- [Heroes of Might and Magic III (히어로즈 오브 마이트 앤 매직 III)](https://github.com/moonhosang/kor-Heroes-of-Might-and-Magic-III) - 2027-01-02
