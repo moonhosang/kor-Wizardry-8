@@ -79,3 +79,4 @@ Wizardry 8(위저드리 8, Steam) 비공식 한국어 패치입니다. 메뉴, �
 - [Heroes of Might & Magic III - HD Edition (히어로즈 오브 마이트 앤 매직 3 HD)](https://github.com/moonhosang/kor-Heroes-3-HD)
 - [Mary Skelter Finale (신옥탑 메리스켈터 Finale)](https://github.com/moonhosang/kor-Mary-Skelter-Finale)
 - [XenoShyft (제노쉬프트)](https://github.com/moonhosang/kor-XenoShyft)
+- [Heroes of Might and Magic III (히어로즈 오브 마이트 앤 매직 III)](https://github.com/moonhosang/kor-Heroes-of-Might-and-Magic-III)
